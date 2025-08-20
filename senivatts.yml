@@ -1,0 +1,414 @@
+# 塞尔维亚语
+sr:
+  voices:
+  - sr-RS-NicholasNeural
+  - sr-RS-SophieNeural
+  rules:
+    q: ''
+    dc: џ
+    xz: ж
+    x: ш
+    y: и
+    w: у
+    h: х
+    p: п
+    b: б
+    t: т
+    d: д
+    k: к
+    g: г
+    c: ч
+    j: ј
+    s: с
+    z: з
+    f: ф
+    v: в
+    m: м
+    n: н
+    l: л
+    r: р
+    i: и
+    u: у
+    e: е
+    o: о
+    a: а
+# 马其顿语
+mk:
+  voices:
+  - mk-MK-AleksandarNeural
+  - mk-MK-MarijaNeural
+  rules:
+    q: ''
+    dc: џ
+    xz: ж
+    x: ш
+    y: и
+    w: у
+    h: х
+    p: п
+    b: б
+    t: т
+    d: д
+    k: к
+    g: г
+    c: ч
+    j: ј
+    s: с
+    z: з
+    f: ф
+    v: в
+    m: м
+    n: н
+    l: л
+    r: р
+    i: и
+    u: у
+    e: е
+    o: о
+    a: а
+# 克罗地亚语、波斯尼亚语、斯洛文尼亚语
+yu:
+  voices:
+  - hr-HR-GabrijelaNeural
+  - hr-HR-SreckoNeural
+  - bs-BA-GoranNeural
+  - bs-BA-VesnaNeural
+  - sl-SI-PetraNeural
+  - sl-SI-RokNeural
+  rules:
+    q: ''
+    dc: dž
+    xz: ž
+    x: š
+    w: u
+    c: č
+    y: i
+# 斯洛伐克语
+sk:
+  voices:
+  - sk-SK-LukasNeural
+  - sk-SK-ViktoriaNeural
+  rules:
+    q: ''
+    dc: dž
+    xz: ž
+    x: š
+    w: u
+    c: č
+    i: i
+    e: é
+# 捷克语
+cs:
+  voices:
+  - cs-CZ-AntoninNeural
+  - cs-CZ-VlastaNeural
+  rules:
+    q: ''
+    dc: dž
+    xz: ž
+    x: š
+    w: u
+    c: č
+    i: y
+    e: é
+# 拉脱维亚语
+lv:
+  voices:
+  - lv-LV-EveritaNeural
+  - lv-LV-NilsNeural
+  rules:
+    q: ''
+    dc: dž
+    xz: ž
+    x: š
+    w: u
+    c: č
+    i: y
+    e: e
+# 立陶宛语
+lt:
+  voices:
+  - lt-LT-LeonasNeural
+  - lt-LT-OnaNeural
+  rules:
+    q: ''
+    dc: dž
+    xz: ž
+    x: š
+    w: u
+    c: č
+    i: y
+# 波兰语
+pl:
+  voices:
+  - pl-PL-MarekNeural
+  - pl-PL-ZofiaNeural
+  rules:
+    q: ''
+    dc: dż
+    xz: ż
+    x: sz
+    w: y
+    c: cz
+    si: sy
+    zi: zy
+    vi: wi
+    ve: we
+    v: ł
+# 匈牙利语
+hu:
+  voices:
+  - hu-HU-NoemiNeural
+  - hu-HU-TamasNeural
+  rules:
+    q: ''
+    s: sz
+    dc: dzs
+    xz: zs
+    x: s
+    y: ű
+    w: u
+    c: cs
+    a: á
+# 乌克兰语
+uk:
+  voices:
+  - uk-UA-OstapNeural
+  - uk-UA-PolinaNeural
+  rules:
+    q: ''
+    dc: дж
+    xz: ж
+    x: ш
+    y: и
+    w: у
+    h: х
+    p: п
+    b: б
+    t: т
+    d: д
+    k: к
+    g: г
+    c: ч
+    j: й
+    s: с
+    z: з
+    f: ф
+    v: в
+    m: м
+    n: н
+    l: л
+    r: р
+    i: і
+    u: у
+    e: е
+    o: о
+    a: а
+# 保加利亚语
+bg:
+  voices:
+  - bg-BG-BorislavNeural
+  - bg-BG-KalinaNeural
+  rules:
+    q: ''
+    dc: дж
+    xz: ж
+    x: ш
+    y: и
+    w: ъ
+    h: х
+    p: п
+    b: б
+    t: т
+    d: д
+    k: к
+    g: г
+    c: ч
+    j: й
+    s: с
+    z: з
+    f: ф
+    v: в
+    m: м
+    n: н
+    l: л
+    r: р
+    i: и
+    u: у
+    e: е
+    o: о
+    a: а
+# 阿尔巴尼亚语
+sq:
+  voices:
+  - sq-AL-AnilaNeural
+  - sq-AL-IlirNeural
+  rules:
+    nq: ng
+    q: ''
+    dc: xh
+    xz: zh
+    x: sh
+    c: ç
+    w: u
+    r: rr
+# 土耳其语
+tr:
+  voices:
+  - tr-TR-AhmetNeural
+  - tr-TR-EmelNeural
+  rules:
+    nq: n
+    q: ''
+    j: y
+    dc: c
+    xz: j
+    x: ş
+    c: ç
+    y: ü
+    w: ı
+# 阿塞拜疆语
+az:
+  voices:
+  - az-AZ-BabekNeural
+  - az-AZ-BanuNeural
+  rules:
+    nq: nğ
+    q: ''
+    j: i
+    dc: c
+    xz: j
+    x: ş
+    c: ç
+    y: ü
+    w: ı
+    g: q
+# 乌兹别克语
+uz:
+  voices:
+  - uz-UZ-MadinaNeural
+  - uz-UZ-SardorNeural
+  rules:
+    nq: ng
+    q: ''
+    j: y
+    dc: j
+    xz: j
+    x: sh
+    c: ch
+    o: oʻ
+    a: o
+    i: y
+    w: i
+    v: v
+# 哈萨克语
+kk:
+  voices:
+  - kk-KZ-AigulNeural
+  - kk-KZ-DauletNeural
+  rules:
+    nq: ң
+    q: ''
+    dc: дж
+    xz: ж
+    x: ш
+    y: ү
+    w: ы
+    h: х
+    p: п
+    b: б
+    t: т
+    d: д
+    k: к
+    g: г
+    c: ч
+    j: й
+    s: с
+    z: з
+    f: ф
+    v: в
+    m: м
+    n: н
+    l: л
+    r: р
+    i: и
+    u: у
+    e: э
+    o: о
+    a: а
+# 祖鲁语
+zu:
+  voices:
+  - zu-ZA-ThandoNeural
+  - zu-ZA-ThembaNeural
+  rules:
+    nq: ng
+    q: ''
+    y: i
+    w: u
+    j: y
+    dc: j
+    c: tsh
+    xz: dl
+    x: sh
+    p: ph
+    t: th
+    k: kh
+    va: wa
+    vo: wo
+    vu: wu
+# 斯瓦希里语
+sw:
+  voices:
+  - sw-TZ-DaudiNeural
+  - sw-TZ-RehemaNeural
+  - sw-KE-RafikiNeural
+  - sw-KE-ZuriNeural
+  rules:
+    nq: ng'
+    q: ''
+    y: i
+    w: u
+    j: y
+    dc: j
+    c: ch
+    xz: zh
+    x: sh
+    va: wa
+    vo: wo
+    vu: wu
+# 格鲁吉亚语
+ka:
+  voices:
+  - ka-GE-EkaNeural
+  - ka-GE-GiorgiNeural
+  rules:
+    nq: ნღ
+    dc: ჯ
+    xz: ჟ
+    q: ''
+    h: ხ
+    p: ფ
+    b: ბ
+    t: თ
+    d: დ
+    k: ქ
+    g: გ
+    c: ჩ
+    j: ი
+    s: ს
+    z: ზ
+    f: ჰვ
+    v: ვ
+    m: მ
+    n: ნ
+    l: ლ
+    r: რ
+    x: შ
+    y: ი
+    w: უ
+    i: ი
+    e: ე
+    a: ა
+    o: ო
+    u: უ
